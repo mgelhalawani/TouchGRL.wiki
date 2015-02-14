@@ -1,0 +1,1 @@
+This page describes the design, and reasoning behind it, of TouchGRL.
