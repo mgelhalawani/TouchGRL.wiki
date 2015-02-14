@@ -14,7 +14,7 @@ Classes though, has the following extra attributes:
 * Deinitializers enable an instance of a class to free up any resources it has assigned.
 * Reference counting allows more than one reference to a class instance.
 
-Additionally, struct are passed by value in Swift. Taking these facts into account, I decided to use struct to represent all model in TouchGRL for the following reasons: 
+Additionally, struct are passed by value in Swift. Taking these facts into account, I decided to use struct to represent all models in TouchGRL for the following reasons: 
 
 * Reduced memory foot print. 
 * Reduced memory management overhead
