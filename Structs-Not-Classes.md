@@ -19,7 +19,7 @@ Additionally, struct are passed by value in Swift. Taking these facts into accou
 * Reduced memory foot print. 
 * Reduced memory management overhead
 * Increased application automated tests
-* Potential of using functional paradigm in the application. 
+* Potential of using functional programming paradigm in the application. 
 
 To understand the last two points, please visit the following links: 
 
