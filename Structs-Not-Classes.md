@@ -1,4 +1,4 @@
-Although Swift is a new language, released in 2014, it reintroduced C/C++ like struct data structure. Structs and classes has a lot in common. Based on Apple Inc. “[he Swift Programming Language.](https://itun.es/ca/jEUH0.l)” book, both have following capabilities:
+Although Swift is a new language, released in 2014, it reintroduced C/C++ like `struct` data structure. Structs and classes has a lot in common. Based on Apple Inc. “[he Swift Programming Language.](https://itun.es/ca/jEUH0.l)” book, both have following capabilities:
 
 * Define properties to store values
 * Define methods to provide functionality
