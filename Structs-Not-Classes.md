@@ -23,8 +23,8 @@ Additionally, struct are passed by value in Swift. Taking these facts into accou
 
 To understand the last two points, please visit the following links: 
 
-[Making Friends with Value Types](http://realm.io/news/andy-matuschak-controlling-complexity/)
-[BOUNDARIES](https://www.destroyallsoftware.com/talks/boundaries)
-[Are We There Yet?](http://www.infoq.com/presentations/Are-We-There-Yet-Rich-Hickey)
-[ Structure and Interpretation of Computer Programs](http://mitpress.mit.edu/sicp/)
-[Enemy of the State](https://www.youtube.com/watch?v=7AqXBuJOJkY)
+* [Making Friends with Value Types](http://realm.io/news/andy-matuschak-controlling-complexity/)
+* [BOUNDARIES](https://www.destroyallsoftware.com/talks/boundaries)
+* [Are We There Yet?](http://www.infoq.com/presentations/Are-We-There-Yet-Rich-Hickey)
+* [ Structure and Interpretation of Computer Programs](http://mitpress.mit.edu/sicp/)
+* [Enemy of the State](https://www.youtube.com/watch?v=7AqXBuJOJkY)
