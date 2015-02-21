@@ -21,8 +21,8 @@ The $-family (pronounced dollar-family) of recognizers, are algorithms that atte
 The advantage of this approach is that it is simple to implement. For example, $P has about 70 lines of pseudocode, a lot of which is a reuse of $1 implementation. Also there are reference implementations in various languages including Objective-C. 
 
 The disadvantages are: 
-Each shape needs its training samples, which will be used to match what the user draws.
-No existing Swift implementation.
+* Each shape needs its training samples, which will be used to match what the user draws.
+* No existing Swift implementation.
 
 #### Conclusion:
 
