@@ -26,6 +26,6 @@ The disadvantages are:
 
 #### Conclusion:
 
-Although, building custom recognizers may provide a better performance, which is yet to be proven, and conform more with the common approach, I have decided to use the $P algorithm for this app as it seems to satisfy what I will need. My decision is based on the simplicity of implementation, where there is no much math needed to create a shapes and the fact that reference implementations already exists. 
+Although, building custom recognizers may provide a better performance, which is yet to be proven, and conform more with the common approach, I have decided to use the $P algorithm for this app as it seems to satisfy what I will need. My decision is based on the simplicity of implementation, where there is need figure out the math for each shape before hand and the fact that reference implementations already exists. 
 
-It is yet to be seen whether I will need to have a mix of both approaches to fully satisfy my need.
+It is yet to be seen though, whether I will need to have a mix of both approaches to fully develop the application.
