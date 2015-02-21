@@ -1,1 +1,1 @@
-This page describes the design, and reasoning behind it, of TouchGRL.
+The pages in this section describe the requirements, design, its reasoning, and the implementation of TouchGRL.
