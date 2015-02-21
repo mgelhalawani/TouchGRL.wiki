@@ -1,4 +1,4 @@
-After researching for the gesture recognition technologies on iOS, the only that I found are the following:
+After researching for the gesture recognition technologies on iOS, the only approaches that I found are: 
 
 #### Implementing a custom UIGestureRecognizer: 
 
