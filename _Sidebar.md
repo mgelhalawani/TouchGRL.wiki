@@ -1,6 +1,6 @@
 * [Home](https://github.com/mgelhalawani/TouchGRL/wiki)
 * Design Approach 
-    * [Structs Not Classes](https://github.com/mgelhalawani/TouchGRL/wiki/Structs-Not-Classes)
+    * [Structs not Classes](https://github.com/mgelhalawani/TouchGRL/wiki/Structs-Not-Classes)
     * [Gesture Recognition](https://github.com/mgelhalawani/TouchGRL/wiki/Gesture-Recognition)
 * [Detailed Design](https://github.com/mgelhalawani/TouchGRL/wiki/Detailed-Design)
 * [Future Work and Improvements](https://github.com/mgelhalawani/TouchGRL/wiki/Future-Work-and-Improvements)
