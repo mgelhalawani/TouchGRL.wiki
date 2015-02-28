@@ -8,7 +8,7 @@ Therefore the following table list the GLR notations and their recognition gestu
 
 | Notation Name | Notation symbol | Gesture       | 
 |:--------------|:---------------:|:-------------:| 
-| Resource      |                 |               | 
+| Resource      |       ![softgaol](/Users/mgelhalawani/Desktop/Softgaol.png)          |               | 
 | Task          |                 |               | 
 | Softgoal      |                 |               | 
 | Goal          |                 |               | 
