@@ -7,7 +7,7 @@ TouchGRL will use the first approach, as we feel it will be more intuitive to th
 Therefore the following table list the GLR notations and their recognition gestures.
 
 | Notation Name | Notation symbol | Gesture       | 
-|:-------------:|:---------------:|:-------------:| 
+|:--------------|:---------------:|:-------------:| 
 | Resource      |                 |               | 
 | Task          |                 |               | 
 | Softgoal      |                 |               | 
