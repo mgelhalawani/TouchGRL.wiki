@@ -8,6 +8,13 @@ Therefore the following table list the GLR notations and their recognition gestu
 
 | Notation Name | Notation symbol | Gesture       | 
 |:-------------:|:---------------:|:-------------:| 
-|               |                 | right-aligned | 
-|               |                 | centered      | 
-|               |                 | are neat      | 
+| Resource      |                 |               | 
+| Task          |                 |               | 
+| Softgoal      |                 |               | 
+| Goal          |                 |               | 
+| Indicator     |                 |               | 
+| Actor         |                 |               | 
+| Contribution  |                 |               | 
+| Dependency    |                 |               | 
+| Decomposition |                 |               |
+| Correlation   |                 |               | 
